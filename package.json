@@ -1,0 +1,45 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "build": {
+    "appId": "com.yourcompany.crmapp",
+    "productName": "CRM Desktop App",
+    "directories": {
+      "buildResources": "assets"
+    },
+    "files": [
+      "main.js",
+      "client/build/**/*",
+      "server/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      "uploads/"
+    ],
+    "win": {
+      "target": "nsis"
+    }
+  },
+  "dependencies": {
+    "ajv": "^6.12.6",
+    "chart.js": "^4.5.0",
+    "cloudinary": "^1.41.3",
+    "dotenv": "^17.0.1",
+    "express": "^4.18.2",
+    "i18next": "^21.6.16",
+    "mongoose": "^7.0.0",
+    "multer": "^2.0.1",
+    "multer-storage-cloudinary": "^4.0.0",
+    "react-chartjs-2": "^5.3.0",
+    "react-i18next": "^11.18.6",
+    "sharp": "^0.34.3",
+    "socket.io-client": "^4.8.1"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.11"
+  }
+}
